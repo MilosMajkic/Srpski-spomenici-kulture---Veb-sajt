@@ -1,0 +1,123 @@
+:root{
+  --bg:#ffffff; --text:#0b132b; --muted:#6c7a89; --primary:#003566; --accent:#d62828;
+  --card:#f6f8fa; --shadow:0 10px 24px rgba(0,0,0,.12);
+  --radius:16px; --fz:16px; --line:1.7;
+}
+:root[data-theme="dark"], body[data-theme="dark"]{
+  --bg:#0e141b; --text:#e6edf3; --muted:#9aa7b1; --primary:#4ea8de; --accent:#ef476f;
+  --card:#121a22; --shadow:0 10px 24px rgba(0,0,0,.35);
+}
+
+/* Osnove */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,sans-serif;background:var(--bg);color:var(--text);font-size:var(--fz);line-height:var(--line)}
+img{max-width:100%;display:block}
+a{color:var(--primary);text-decoration:none}
+a:focus,button:focus,input:focus,select:focus,textarea:focus{outline:3px solid var(--accent);outline-offset:2px}
+.mutirano{color:var(--muted)}
+.sekcija{padding:2rem 1rem;max-width:1100px;margin:0 auto}
+.tekst{max-width:90ch}
+
+/* Skip link (ako postoji) */
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{left:1rem;top:1rem;width:auto;height:auto;background:#000;color:#fff;padding:.5rem 1rem;border-radius:8px;z-index:999}
+
+/* Zaglavlje */
+.zaglavlje{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:linear-gradient(90deg,var(--card),transparent)}
+.zaglavlje.jednostavno{position:relative}
+.znak{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;color:var(--text)}
+.glavni-meni ul{display:flex;align-items:center;gap:1rem;list-style:none;margin:0;padding:0}
+.glavni-meni a{padding:.5rem .75rem;border-radius:10px;color:var(--text)}
+.glavni-meni a:hover,.glavni-meni a:focus{background:var(--card)}
+
+/* Dugmad */
+.dugme{border:1px solid var(--primary);background:transparent;color:var(--primary);padding:.6rem 1rem;border-radius:999px;cursor:pointer;transition:transform .15s ease, box-shadow .2s ease}
+.dugme:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.dugme.primarno{background:var(--primary);color:#fff;border-color:var(--primary)}
+
+/* Kartice i galerija (galerija.html) */
+.kartica{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:block;transition:transform .2s ease}
+.kartica:hover{transform:translateY(-4px)}
+.kartica-body{padding:.8rem 1rem}
+.galerija{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+
+/* Spomenik detalj (spomenik.html) */
+#detalj{max-width:900px;margin:0 auto;padding:2rem 1rem}
+#detalj article{display:block}
+#detalj .slika{border-radius:var(--radius);overflow:hidden;margin-bottom:1rem}
+#detalj .slika img{width:100%;height:auto;display:block;border-radius:var(--radius)}
+#detalj h1{margin-top:.5rem}
+
+/* Mapa (mapa.html) */
+.mapa-raspored{display:grid;grid-template-columns:320px 1fr;gap:1rem;padding:1rem}
+.mapa-bočna{background:var(--card);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow)}
+.filteri{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
+.filteri input[type="search"], .filteri select{border:1px solid #c9d1d9;background:transparent;color:var(--text);padding:.6rem .75rem;border-radius:10px;flex:1 1 160px}
+.oznaka{display:flex;align-items:center;gap:.5rem}
+.spisak{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.spisak li{background:var(--card);border-radius:12px;padding:.5rem .7rem;border:1px solid #e5e7eb}
+.mapa{height:76vh;border-radius:var(--radius);overflow:hidden}
+
+/* Forma (kontakt.html) */
+.forma{display:grid;gap:.8rem;max-width:680px;margin-inline:auto}
+.forma input,.forma textarea{border:1px solid #c9d1d9;background:transparent;color:var(--text);padding:.6rem .75rem;border-radius:10px}
+.kartica.forma{background:var(--card);padding:1rem;border-radius:var(--radius);box-shadow:var(--shadow)}
+.forma .dugme{justify-self:start}
+
+/* Futer */
+.futer{padding:1rem;text-align:center;color:var(--muted)}
+
+/* Efekti */
+.fade{animation:fade .8s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* Responsivnost */
+@media (max-width: 900px){
+  .mapa-raspored{grid-template-columns:1fr}
+  #detalj{grid-template-columns:1fr}
+}
+@media (max-width: 720px){
+  .glavni-meni ul{display:none}
+  .glavni-meni.open ul{display:flex;position:absolute;right:1rem;top:56px;flex-direction:column;background:var(--card);padding:.5rem;border-radius:12px;box-shadow:var(--shadow)}
+}
+
+/* Pristupačnost */
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important; transition:none !important}
+}
+
+/* === Glow efekat za naslove na stranici "O projektu" === */
+.sekcija h1,
+.sekcija h2{
+  position: relative;
+  display: inline-block;
+  padding:.1rem .6rem;
+  border-radius:12px;
+  text-shadow:0 2px 10px rgba(0,0,0,.15),0 0 22px rgba(0,53,102,.35);
+}
+.sekcija h1::after,
+.sekcija h2::after{
+  content:"";
+  position:absolute;
+  inset:-10px;
+  border-radius:inherit;
+  z-index:-1;
+  pointer-events:none;
+  background:
+    radial-gradient(60% 50% at 25% 40%, var(--primary) 25%, transparent 70%),
+    radial-gradient(70% 60% at 75% 60%, var(--accent) 20%, transparent 70%);
+  filter:blur(18px);
+  opacity:.55;
+}
+:root[data-theme="dark"] .sekcija h1::after,
+:root[data-theme="dark"] .sekcija h2::after,
+body[data-theme="dark"] .sekcija h1::after,
+body[data-theme="dark"] .sekcija h2::after{
+  opacity:.75;
+  filter:blur(22px);
+}
+.sekcija h1:hover::after,
+.sekcija h2:hover::after{
+  opacity:.85;
+}

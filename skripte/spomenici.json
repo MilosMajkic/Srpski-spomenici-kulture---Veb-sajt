@@ -1,0 +1,350 @@
+[
+  {
+    "id": "studenica",
+    "naziv": "Manastir Studenica",
+    "slug": "manastir-studenica",
+    "lokacija": {
+      "lat": 43.48672,
+      "lng": 20.53164,
+      "region": "Raški okrug"
+    },
+    "drzavnoPodrucje": "Srbija",
+    "opis": "Manastir Studenica, osnovan 1186. godine od strane velikog župana Stefana Nemanje, predstavlja značajan spomenik srpske srednjovekovne kulture i umetnosti. Nalazi se 57 km južno od Kraljeva, u blizini reke Ibar, na severnim padinama Golije. Kompleks obuhvata četiri crkve, uključujući Bogorodičinu crkvu, poznatu po raškom stilu arhitekture, koji kombinuje romaničke i vizantijske elemente. Freske, posebno Raspeće Hristovo iz 1207. godine, smatraju se vrhuncem srednjovekovne umetnosti. Manastir je bio duhovno, kulturno i političko središte za vreme Svetog Save, koji je ovde napisao Studenički tipik. Čuva mošti Stefana Nemanje i drugih članova dinastije Nemanjić. UNESCO ga je uvrstio u Svetsku baštinu 1986. godine, a danas je muzej sa dragocenostima iz riznice.",
+    "era": "Srednji vek",
+    "kategorija": "Sakralno",
+    "unesco": {
+      "jeste": true,
+      "godina": 1986
+    },
+    "tags": ["Nemanjići", "Sveti Sava", "freske", "raški stil", "Svetska baština"],
+    "slike": ["studenica.jpg", "studenica2.jpg"],
+    "funFacts": [
+      "Manastir je zamišljen kao mauzolej dinastije Nemanjić, gde se čuvaju mošti Stefana Nemanje i drugih članova porodice.",
+      "Bogorodičina crkva ima najbogatiju romaničku fasadnu plastiku u srpskoj kulturi.",
+      "Sveti Sava je u Studenici napisao Studenički tipik, dokument koji reguliše monaški život i odnose sa državom.",
+      "Na južnom portalu Bogorodične crkve nalazi se najstariji srpski sunčanik sa slovima umesto brojeva.",
+      "Arheološka istraživanja otkrila su ostatke dve dodatne crkve iz 13. veka u manastirskom kompleksu."
+    ],
+    "kviz": [
+      {
+        "pitanje": "Ko je osnovao manastir Studenica?",
+        "odgovori": ["Stefan Nemanja", "Sveti Sava", "Kralj Milutin", "Knez Miloš"],
+        "tacanIndex": 0,
+        "objasnjenje": "Manastir Studenicu osnovao je veliki župan Stefan Nemanja 1186. godine."
+      },
+      {
+        "pitanje": "U kojoj godini je Studenica uvrštena u Svetsku baštinu UNESCO-a?",
+        "odgovori": ["1986", "1975", "2000", "1960"],
+        "tacanIndex": 0,
+        "objasnjenje": "Studenica je uvrštena u Svetsku baštinu UNESCO-a 1986. godine."
+      },
+      {
+        "pitanje": "Koja freska iz Studenice smatra se vrhuncem srednjovekovne umetnosti?",
+        "odgovori": ["Raspeće Hristovo", "Žitije Svetog Simeona", "Freska Svetog Save", "Portret Nemanjića"],
+        "tacanIndex": 0,
+        "objasnjenje": "Freska Raspeće Hristovo iz 1207. godine smatra se vrhuncem srednjovekovne umetnosti."
+      }
+    ],
+    "povezani": ["zica", "sopocani"]
+  },
+  {
+    "id": "decani",
+    "naziv": "Manastir Visoki Dečani",
+    "slug": "manastir-visoki-decani",
+    "lokacija": {
+      "lat": 42.54694,
+      "lng": 20.26639,
+      "region": "Pećki okrug"
+    },
+    "drzavnoPodrucje": "Kosovo",
+    "opis": "Manastir Visoki Dečani, srpski srednjovekovni pravoslavni manastir, nalazi se u Dečanima, jugozapadno od Peći, u udolini pored reke Dečanske Bistrice, ispod planinskog masiva Prokletija. Zadužbina je kralja Stefana Dečanskog i cara Stefana Dušana, a inicijativa za gradnju pripadala je Svetom Savi. Gradnja je trajala od 1326/1327. do 1334/1335. godine, a freske su završene oko 1348. godine. Glavni majstor bio je fra Vita iz Kotora. Manastirska crkva, posvećena Vaznesenju Gospodnjem, predstavlja petobrodnu građevinu u raškom stilu, sa elementima romanogotičke i vizantijske arhitekture. Freske su jedan od najvrednijih primera renesanse Paleologa. Mošti Stefana Dečanskog i Jelene Dečanske počivaju u manastiru. Od 2004. godine deo je Uneskove svetske baštine, a od 2006. na listi ugroženih spomenika. Manastir je pretrpeo napade i opsade tokom istorije, uključujući i moderne incidente.",
+    "era": "Srednji vek",
+    "kategorija": "Sakralno",
+    "unesco": {
+      "jeste": true,
+      "godina": 2004
+    },
+    "tags": ["srpska pravoslavna crkva", "srednjovekovna arhitektura", "freske", "Unesko", "zadužbina"],
+    "slike": ["decani.jpg", "decani2.jpg"],
+    "funFacts": [
+      "Manastir je nazvan 'Visoki' zbog svojih impozantnih dimenzija, dug je 36 metara i visok 30 metara.",
+      "Gradnju manastira nadgledao je arhiepiskop Danilo Drugi, sakupivši mnoge umetničke majstore.",
+      "Freske manastira, oslikane između 1347. i 1348. godine, smatraju se dragocenim zapisom života u 14. veku.",
+      "Manastir je preživeo pokušaj preobražavanja u džamiju 1692. godine, što se pripisuje čudu.",
+      "Kolekcija rukopisnih knjiga manastira Dečani po značaju je odmah iza hilandarske."
+    ],
+    "kviz": [
+      {
+        "pitanje": "Ko je bio glavni majstor pri gradnji Manastira Visokih Dečana?",
+        "odgovori": ["Fra Vita iz Kotora", "Sveti Sava", "Stefan Dušan", "Danilo Drugi"],
+        "tacanIndex": 0,
+        "objasnjenje": "Glavni majstor bio je fra Vita iz Kotora, franjevacki, što je uklesano na mermernom nadvratniku."
+      },
+      {
+        "pitanje": "U kojoj godini je manastir upisan na listu Uneskove svetske baštine?",
+        "odgovori": ["2004", "1990", "2006", "1980"],
+        "tacanIndex": 0,
+        "objasnjenje": "Manastir je proglašen za svetsku baštinu UNESCO-a 2004. godine."
+      },
+      {
+        "pitanje": "Ko je inicirao gradnju Manastira Visokih Dečana?",
+        "odgovori": ["Sveti Sava", "Stefan Dečanski", "Stefan Dušan", "Fra Vita"],
+        "tacanIndex": 0,
+        "objasnjenje": "Inicijativa za gradnju pripadala je Svetom Savi, iako je zadužbina Stefana Dečanskog i Dušana."
+      }
+    ],
+    "povezani": ["gracanica", "studenica"]
+  },
+  {
+    "id": "gracanica",
+    "naziv": "Manastir Gračanica",
+    "slug": "manastir-gracanica",
+    "lokacija": {
+      "lat": 42.5983,
+      "lng": 21.1933,
+      "region": "Kosovo i Metohija"
+    },
+    "drzavnoPodrucje": "Kosovo",
+    "opis": "Manastir Gračanica, zadužbina kralja Stefana Uroša II Milutina, izgrađen je između 1315. i 1321. godine na mestu starijeg hrama, posvećenog Uspenju Presvete Bogorodice. Nalazi se u Gračanici, 10 km od Prištine, i pripada Raško-prizrenskoj eparhiji Srpske pravoslavne crkve. Crkva, izvedena u srpsko-vizantijskom stilu, ima tri apsida i pet kubeta, sa freskama koje prikazuju Nemanjiće, kraljicu Simonidu i verske motive. Manastir je bio duhovno i umetničko središte u 14. i 15. vеку, sa stotinama monaha. U 1539. osnovana je Gračanička štamparija, poznata po Gračaničkom oktoih. Pod osmanskom vlašću, manastir je pljačkan, a kasnije obnovljen od monahinja posle Drugog svetskog rata. Od 1999. služi kao sedište episkopa raško-prizrenskog. Proglašen spomenikom kulture 1990, a 2006. uvršten na Uneskovu listu ugrožene svetske baštine.",
+    "era": "Srednji vek",
+    "kategorija": "Sakralno",
+    "unesco": {
+      "jeste": true,
+      "godina": 2004
+    },
+    "tags": ["manastir", "srpska pravoslavna crkva", "Milutin", "freske", "Unesko", "Kosovo"],
+    "slike": ["gracanica.webp", "gracanica2.jpg"],
+    "funFacts": [
+      "Manastir Gračanica izgrađen je na mestu stare crkve, nekadašnjeg sedišta Lipljanske eparhije.",
+      "U 1539. godini osnovana je Gračanička štamparija, poznata po izdanju Gračaničkog oktoih.",
+      "Freske u manastiru prikazuju rodoslov Nemanjića i portrete kralja Milutina i kraljice Simonide.",
+      "Od 1999. manastir je sedište episkopa raško-prizrenskog, postavši nacionalno i političko središte Srba.",
+      "Crkva ima pet kubeta, nekada pokrivenih olovom, a kasnije plehom, zbog pljačke u 19. veku."
+    ],
+    "kviz": [
+      {
+        "pitanje": "Ko je bio ktitor manastira Gračanice?",
+        "odgovori": ["Stefan Dušan", "Stefan Uroš II Milutin", "Lazar Hrebeljanović", "Karađorđe"],
+        "tacanIndex": 1,
+        "objasnjenje": "Manastir Gračanica zadužbina je kralja Stefana Uroša II Milutina, izgrađen između 1315. i 1321. godine."
+      },
+      {
+        "pitanje": "Godine kog veka osnovana je Gračanička štamparija?",
+        "odgovori": ["14. vek", "15. vek", "16. vek", "17. vek"],
+        "tacanIndex": 2,
+        "objasnjenje": "Gračanička štamparija osnovana je 1539. godine, u 16. vеку, i poznata je po Gračaničkom oktoihu."
+      },
+      {
+        "pitanje": "U kojoj godini je manastir uvršten na Uneskovu listu?",
+        "odgovori": ["2004", "1990", "1539", "1315"],
+        "tacanIndex": 0,
+        "objasnjenje": "Manastir je uvršten na Uneskovu listu svetske baštine 2004. godine."
+      }
+    ],
+    "povezani": ["decani", "gazimestan"]
+  },
+  {
+    "id": "gazimestan",
+    "naziv": "Gazimestan",
+    "slug": "gazimestan",
+    "lokacija": {
+      "lat": 42.6877,
+      "lng": 21.1208,
+      "region": "Kosovo Polje"
+    },
+    "drzavnoPodrucje": "Kosovo",
+    "opis": "Gazimestan je memorijalni kompleks podignut u znak sećanja na Kosovsku bitku iz 1389. godine, smešten oko 6-7 km jugoistočno od Kosova polja, na putu Priština—Kosovska Mitrovica, 5 km severozapadno od Prištine. Spomenik kosovskim junacima, u obliku srednjovekovne kule visoke 25 m, podignut je 1953. godine po projektu Aleksandra Deroka. Unutar kule nalaze se stihovi epskih pesama kosovskog ciklusa, a sa platforme na vrhu vidi se prostor bitke. Kompleks uključuje i Muratovo i Barjaktarevo turbe. Svake godine, na Vidovdan, održava se pomen, a 1989. obeležena je 600. godišnjica bitke sa likovnim aplikacijama i govorom Slobodana Miloševića. Kompleks je oštećen 1999. godine, a danas se koristi i kao hipodrom, uprkos zaštiti.",
+    "era": "Srednji vek",
+    "kategorija": "Spomenik",
+    "unesco": {
+      "jeste": false,
+      "godina": null
+    },
+    "tags": ["Kosovska bitka", "spomenik", "Vidovdan", "memorijal", "kula", "istorija"],
+    "slike": ["gazimestan.jpg", "gazimestan2.jpg"],
+    "funFacts": [
+      "Spomenik kosovskim junacima visok je 25 metara i ima platformu sa koje se vidi mesto bitke.",
+      "Naziv Gazimestan potiče od arapske reči 'gazi', što znači heroj, i srpske reči 'mesto'.",
+      "Na Vidovdan 1989. okupilo se oko milion ljudi povodom 600. godišnjice Kosovske bitke.",
+      "Kompleks uključuje i Muratovo i Barjaktarevo turbe, smeštene u blizini spomenika.",
+      "Godine 1999. spomen-obeležje je oštećeno miniranjem u prisustvu KFOR snaga."
+    ],
+    "kviz": [
+      {
+        "pitanje": "Kada je podignut spomenik kosovskim junacima na Gazimestanu?",
+        "odgovori": ["1389.", "1953.", "1989.", "1999."],
+        "tacanIndex": 1,
+        "objasnjenje": "Spomenik je podignut 1953. godine po projektu Aleksandra Deroka."
+      },
+      {
+        "pitanje": "Šta se svake godine održava na Gazimestanu 28. juna?",
+        "odgovori": ["Parada", "Pomen", "Koncert", "Takmičenje"],
+        "tacanIndex": 1,
+        "objasnjenje": "Na Vidovdan, 28. juna, održava se pomen kod spomenika."
+      },
+      {
+        "pitanje": "Ko je predvodio srpsku vojsku u Kosovskoj bici?",
+        "odgovori": ["Knez Lazar", "Stefan Lazarević", "Slobodan Milošević", "Aleksandar Derok"],
+        "tacanIndex": 0,
+        "objasnjenje": "Knez Lazar je predvodio srpsku vojsku u Kosovskoj bici 1389. godine."
+      },
+      {
+        "pitanje": "Gde se nalazi Gazimestan u odnosu na Prištinu?",
+        "odgovori": ["5 km severozapadno", "6 km jugoistočno", "10 km severno", "2 km istočno"],
+        "tacanIndex": 0,
+        "objasnjenje": "Gazimestan je 5 km severozapadno od Prištine."
+      }
+    ],
+    "povezani": ["gracanica", "decani"]
+  },
+  {
+    "id": "petrovaradin",
+    "naziv": "Petrovaradinska tvrđava",
+    "slug": "petrovaradinska-tvrdjava",
+    "lokacija": {
+      "lat": 45.2522,
+      "lng": 19.8622,
+      "region": "Vojvodina"
+    },
+    "drzavnoPodrucje": "Srbija",
+    "opis": "Petrovaradinska tvrđava nalazi se na desnoj obali Dunava, u Petrovaradinu, delu grada Novog Sada, na petrovaradinskoj steni. Izgrađena je od 1692. do 1780. godine od strane Austrije, na mestu srednjovekovne građevine, zbog opasnosti od Turaka i blizine granice sa Osmanskim carstvom. Tvrđava, poznata i kao 'Gibraltar na Dunavu', ima bogatu istoriju od praistorije do danas, sa dokazima o naseljavanju još od 19.000–15.000 godina pre nove ere. U srednjem veku bila je utvrđeno naselje, a tokom turske vladavine i austrijske obnove doživela je značajne bitke, poput one 1716. godine, a kasnije je postala kulturno dobro od velikog značaja, otvoreno za posetioce od 1951. godine. Danas je važan istorijski i turistički spomenik.",
+    "era": "Novi vek",
+    "kategorija": "Tvrđava",
+    "unesco": {
+      "jeste": false,
+      "godina": null
+    },
+    "tags": ["tvrđava", "Petrovaradin", "Novi Sad", "Dunav", "istorija", "Austrija", "Turci"],
+    "slike": ["Petrovaradin.jpg", "Ptvrdjava2.jpg"],
+    "funFacts": [
+      "Petrovaradinska tvrđava se naziva 'Gibraltar na Dunavu' zbog svoje veličine i dominacije.",
+      "Čovek naseljava prostor tvrđave u kontinuitetu od 19.000–15.000 godina pre nove ere, čak i u paleolitu.",
+      "Tokom izgradnje, tvrđava je dobila kontraminske sistem duge 16 km, završen 1776. godine.",
+      "U 18. veku, tvrđava je bila naoružana sa 400 artiljerijskih oruđa, što je bio izuzetan broj za to vreme.",
+      "Bitka 1716. godine protiv Turaka, pod Eugenom Savojskim, trajala je samo četiri sata, uprkos dvostruko brojčanoj nadmoći neprijatelja."
+    ],
+    "kviz": [
+      {
+        "pitanje": "Kada je počela izgradnja Petrovaradinske tvrđave?",
+        "odgovori": ["1692.", "1780.", "1526.", "1688."],
+        "tacanIndex": 0,
+        "objasnjenje": "Izgradnja tvrđave počela je 1692. godine i trajala do 1780."
+      },
+      {
+        "pitanje": "Kako se još naziva Petrovaradinska tvrđava?",
+        "odgovori": ["Gibraltar na Dunavu", "Tvrđava na Savi", "Kula na Dunavu", "Citadela Srema"],
+        "tacanIndex": 0,
+        "objasnjenje": "Petrovaradinska tvrđava poznata je i kao 'Gibraltar na Dunavu' zbog svoje veličine i dominacije."
+      },
+      {
+        "pitanje": "Ko je komandovao austrijskim snagama u bici kod Petrovaradina 1716. godine?",
+        "odgovori": ["Eugen Savojski", "Karl Evgen de Kroa", "Stefan Lazarević", "Kralj Milutin"],
+        "tacanIndex": 0,
+        "objasnjenje": "Eugen Savojski komandovao je austrijskim snagama u bici 1716. godine."
+      }
+    ],
+    "povezani": ["kalemegdan", "cele-kula"]
+  },
+  {
+    "id": "kalemegdan",
+    "naziv": "Beogradska tvrđava",
+    "slug": "beogradska-tvrdjava-kalemegdan",
+    "lokacija": {
+      "lat": 44.8235,
+      "lng": 20.4499,
+      "region": "Beograd"
+    },
+    "drzavnoPodrucje": "Srbija",
+    "opis": "Beogradska tvrđava, smeštena na ušću Save i Dunava u opštini Stari grad, predstavlja istorijsko jezgro Beograda i jedan od najznačajnijih spomenika kulture u Srbiji. Podignuta u 1. veku kao palisada sa zemljanim bedemima, tvrđava se tokom vekova razvijala od rimskog kastruma (2. vek) i vizantijskog kastela (6. i 12. vek) do srednjovekovne prestonice Srpske despotovine (13. i 15. vek) i austrijsko-osmanskog artiljerijskog utvrđenja (17. i 18. vek). Danas čini deo Kalemegdanskog parka, sa Gornjim i Donjim gradom, i služi kao muzej prošlosti Beograda. Zaštićena odmah posle Drugog svetskog rata, 1979. proglašena je spomenikom kulture od izuzetnog značaja. Godišnje je posećuje preko 2 miliona posetilaca, što je čini najposećenijom turističkom atrakcijom u gradu.",
+    "era": "Antika",
+    "kategorija": "Tvrđava",
+    "unesco": {
+      "jeste": false,
+      "godina": null
+    },
+    "tags": ["istorija", "kultura", "turizam", "spomenik", "fortifikacija"],
+    "slike": ["kalemegdan-tvrdjava.jpg", "kalemegdan2.jpg"],
+    "funFacts": [
+      "Beogradska tvrđava bila je mesto istraživanja organizacije Anenerbe tokom Drugog svetskog rata.",
+      "Rimski bunar na tvrđavi dugo je bio zabranjen za posetu, a danas je predmet restauracije.",
+      "Grobnica narodnih heroja na Kalemegdanu često je bila meta vandalizma, što je izazvalo javne reakcije.",
+      "Tvrđava je 2019. godine proglašena jednim od 14 ugroženih lokaliteta kulturnog nasleđa Evrope.",
+      "Planovi za žičaru između Kalemegdana i Ušća izazvali su kontroverze zbog seče stabala."
+    ],
+    "kviz": [
+      {
+        "pitanje": "U kom periodu su nastali prvi utvrđeni objekti Beogradske tvrđave?",
+        "odgovori": ["Srednji vek", "Antički period", "Novi vek", "19. vek"],
+        "tacanIndex": 1,
+        "objasnjenje": "Prvi utvrđeni objekti datiraju iz antičkog perioda, što je navedeno u opisu tvrđave."
+      },
+      {
+        "pitanje": "Koji objekat na Kalemegdanu je često bio meta vandalizma?",
+        "odgovori": ["Rimski bunar", "Grobnica narodnih heroja", "Prirodnjački muzej", "Veliko stepenište"],
+        "tacanIndex": 1,
+        "objasnjenje": "Grobnica narodnih heroja bila je više puta oskrnavljena, što je dokumentovano u tekstu."
+      },
+      {
+        "pitanje": "Kada je Beogradska tvrđava proglašena spomenikom kulture od izuzetnog značaja?",
+        "odgovori": ["1979", "1945", "1990", "2019"],
+        "tacanIndex": 0,
+        "objasnjenje": "Tvrđava je proglašena spomenikom kulture od izuzetnog značaja 1979. godine."
+      }
+    ],
+    "povezani": ["petrovaradin", "cele-kula"]
+  },
+  {
+    "id": "cele-kula",
+    "naziv": "Ćele-kula",
+    "slug": "cele-kula",
+    "lokacija": {
+      "lat": 43.3122,
+      "lng": 21.9238,
+      "region": "Niš"
+    },
+    "drzavnoPodrucje": "Srbija",
+    "opis": "Ćele-kula je kamena struktura u Nišu, Srbija, izgrađena 1809. godine od strane Osmanskog carstva nakon Bitke na Čegaru tokom Prvog srpskog ustanka. Toranj, visok 4,5 metara, prvobitno je sadržao 952 lobanje srpskih pobunjenika, uključujući i Stevana Sinđelića, koji je detonirao barutnu magacinu umesto da se preda. Lobanje su bile ugrađene u zidove kao upozorenje stanovništvu. Godine 1861. poslednji osmanski guverner Niša, Midhat-paša, naredio je razmontiranje tornja, ali nakon oslobođenja Niša 1878. struktura je delimično obnovljena i 1892-1894. okružena kapelom. Danas u zidinama ostaje 58 lobanja, a jedna, navodno Sinđelićeva, čuva se u staklenoj posudi pored tornja. Ćele-kula je simbol srpske borbe za nezavisnost i privlači 30.000-50.000 posetilaca godišnje.",
+    "era": "Novi vek",
+    "kategorija": "Spomenik",
+    "unesco": {
+      "jeste": false,
+      "godina": null
+    },
+    "tags": ["istorija", "Osmansko carstvo", "Prvi srpski ustanak", "Stevan Sinđelić", "kultura"],
+    "slike": ["Cele-kula.jpg", "celekula2.jpg"],
+    "funFacts": [
+      "Prvobitno je Ćele-kula imala 952 lobanja ugrađenih u 14 redova.",
+      "Francuski pesnik Alfonz de Lamartin posetio je toranj 1833. i opisao ga kao simbol srpske nezavisnosti.",
+      "Kapela oko tornja izgrađena je između 1892. i 1894. godine, a renovirana je 1937. i 1989.",
+      "Jedna od lobanja, navodno Stevana Sinđelića, čuva se u staklenoj posudi pored tornja.",
+      "Toranj je proglašen Kulturnim spomenikom izuzetnog značaja 1948. godine."
+    ],
+    "kviz": [
+      {
+        "pitanje": "Kada je Ćele-kula izgrađena?",
+        "odgovori": ["1809.", "1878.", "1861.", "1894."],
+        "tacanIndex": 0,
+        "objasnjenje": "Ćele-kula je izgrađena 1809. godine nakon Bitke na Čegaru tokom Prvog srpskog ustanka."
+      },
+      {
+        "pitanje": "Koliko lobanja danas ostaje u zidinama Ćele-kule?",
+        "odgovori": ["58", "952", "300", "100"],
+        "tacanIndex": 0,
+        "objasnjenje": "Prema podacima, u zidinama Ćele-kule ostaje 58 lobanja."
+      },
+      {
+        "pitanje": "Ko je naredio razmontiranje Ćele-kule 1861. godine?",
+        "odgovori": ["Midhat-paša", "Huršid-paša", "Stevan Sinđelić", "Karađorđe"],
+        "tacanIndex": 0,
+        "objasnjenje": "Poslednji osmanski guverner Niša, Midhat-paša, naredio je razmontiranje tornja 1861. godine."
+      },
+      {
+        "pitanje": "Zašto je Stevan Sinđelić detonirao barutnu magacinu?",
+        "odgovori": ["Da bi uništio Turke", "Da bi pobegao", "Da bi spasao zarobljenike", "Da bi uništio toranj"],
+        "tacanIndex": 0,
+        "objasnjenje": "Stevan Sinđelić detonirao je barutnu magacinu da bi uništio i sebe i napadače, umesto da se preda."
+      }
+    ],
+    "povezani": ["petrovaradin", "kalemegdan"]
+  }
+]

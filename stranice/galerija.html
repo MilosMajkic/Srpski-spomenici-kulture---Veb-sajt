@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <title>Galerija</title>
+  <meta name="description" content="Galerija fotografija kulturalnih spomenika Srbije i Kosova.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../slike/favicon.ico">
+  <link rel="stylesheet" href="../css/stil.css">
+</head>
+<body>
+<header class="zaglavlje jednostavno">
+  <a class="znak" href="../index.html">
+    <img src="../slike/logo.png" alt="logo">
+    <span>Spomenici – Galerija</span>
+  </a>
+  <nav id="nav" class="glavni-meni" aria-label="Glavna navigacija">
+      <ul>
+        <li><a class="aktivno" href="../index.html">Početna</a></li>
+        <li class="ima-podmeni">
+          
+          <ul class="podmeni" aria-label="Podmeni spomenici">
+            <li><a href="stranice/mapa.html">Mapa</a></li>
+            <li><a href="stranice/galerija.html">Galerija</a></li>
+            <li><a href="stranice/istorija.html">Istorija</a></li>
+          </ul>
+        </li>
+        <li><a href="stranice/o-nama.html">O nama</a></li>
+        <li><a href="stranice/kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+</header>
+
+<main class="sekcija">
+  <h1>Galerija</h1>
+  <div class="galerija" id="gal"></div>
+</main>
+
+<footer class="futer"><p>© <span id="y"></span> Spomenici Srbije</p></footer>
+
+
+<script src="../skripte/script.js" defer></script>
+
+
+<script src="../skripte/galerija.js" defer></script>
+</body>
+</html>

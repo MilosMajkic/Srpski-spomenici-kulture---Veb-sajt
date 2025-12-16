@@ -1,0 +1,395 @@
+:root{
+  --bg: #0b1117; --text:#e6edf3; --muted:#9fb3c8; --primary:#2563eb; --card:#0f1722;
+  --ring:#5b9bff; --shadow: 0 10px 30px rgba(0,0,0,.25);
+  --fontScale:1; /* menja se JS-om */
+}
+[data-theme="light"]{
+  --bg:#f8fafc; --text:#0a0909; --muted:#475569; --card:#ffffff; --shadow:0 8px 28px rgba(2,6,23,.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);
+  color:var(--text);
+  font:400 calc(16px*var(--fontScale))/1.6 system-ui,Segoe UI,Roboto,Arial,sans-serif}
+img{max-width:100%;
+  display:block}
+a{color:var(--primary);
+  text-decoration:none}
+a:focus,button:focus,input:focus,select:focus{
+  outline:2px solid var(--ring);
+  outline-offset:2px}
+.muted{
+  color:var(--muted)}
+
+.preskoci-link{
+  position:absolute;
+  left:-9999px;
+  top:auto;
+  width:1px;
+  height:1px;
+  overflow:hidden}
+.preskoci-link:focus{
+  left:12px;top:12px;
+  width:auto;height:auto;
+  background:#fff;
+  color:#000;
+  padding:.5rem .75rem;
+  border-radius:.5rem;
+  z-index:1000}
+
+/* Header */
+.zaglavlje-sajta{position:sticky;
+  top:0;z-index:50;
+  display:flex;
+  align-items:center;
+  gap:16px;justify-content:space-between;
+  padding:10px 16px;background:linear-gradient(180deg, rgba(3,7,18,.8), rgba(3,7,18,.5));
+  backdrop-filter:blur(6px)}
+[data-theme="light"] .zaglavlje-sajta{
+  background:linear-gradient(180deg, rgba(255,255,255,.9), rgba(255,255,255,.6));
+  backdrop-filter:blur(6px)}
+.logo{display:flex;
+  gap:10px;
+  align-items:center;
+  color:var(--text);
+  font-weight:700}
+
+.glavni-meni > ul{display:flex;
+  gap:14px;list-style:none;
+  margin:0;padding:0;
+  align-items:center;
+  flex-wrap:wrap}
+
+.glavni-meni a,.glavni-meni button{
+  color:var(--text);background:none;
+  border:0;
+  padding:8px 10px;
+  border-radius:10px;cursor:pointer;
+  font:inherit
+}
+.glavni-meni a:hover,.glavni-meni button:hover{
+  background:rgba(255,255,255,.06)}
+.akcije-zaglavlja{
+  display:flex;gap:8px;
+  align-items:center}
+.dugme{
+  border:1px solid rgba(148,163,184,.3);
+  background:transparent;
+  color:var(--text);padding:.6rem .9rem;
+  border-radius:12px;cursor:pointer}
+.dugme.primarno{
+  border-color:transparent;
+  background:var(--primary);color:#fff}
+.dugme.prozirno{
+  background:transparent}
+.meni-preklopnik{display:none;
+  border:1px solid rgba(148,163,184,.3);
+  background:transparent;color:var(--text);
+  padding:.45rem .6rem;
+  border-radius:10px}
+
+/* Dropdown */
+.ima-podmeni{position:relative}
+/*  Specifičnije i po defaultu sakriveno */
+.glavni-meni .ima-podmeni > .podmeni{
+  display:none;
+  position:absolute;top:100%;left:0;
+  background:var(--card);
+  border:1px solid rgba(148,163,184,.2);
+  border-radius:12px;
+  min-width:180px;
+  box-shadow:var(--shadow);
+  padding:.4rem;
+}
+/* Pokaži na hover/focus-within */
+.glavni-meni .ima-podmeni:hover > .podmeni,
+.glavni-meni .ima-podmeni:focus-within > .podmeni{
+  display:block;
+}
+.podmeni a{display:block;padding:.45rem .6rem;border-radius:8px}
+.podmeni a:hover{background:rgba(148,163,184,.12)}
+
+/* Hero (video pozadina, uvećano) */
+.heroj{
+  position: relative;
+  isolation: isolate;
+  display: grid;               /* lako centriranje sadržaja */
+  place-items: center;
+  min-height: 75vh;            /* VIŠE: zauzmi 75% ekrana */
+  padding: 72px 20px 50px;     /* zadrži margine gore/dole */
+  overflow: hidden;
+}
+@media (max-width: 860px){
+  .heroj{ min-height: 60vh; }   /* malo niže na mobilu */
+}
+
+.heroj-sadrzaj{
+  position: relative;
+  z-index: 2;
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* veći naslov i CTA */
+.heroj-sadrzaj h1{
+  margin: 0 0 10px;
+  font-size: clamp(28px, 4.5vw, 56px);
+  line-height: 1.15;
+}
+.heroj-sadrzaj p{
+  font-size: clamp(16px, 1.2vw + .5rem, 20px);
+}
+.heroj-cta .dugme{
+  padding: .8rem 1.2rem;
+  font-size: 1.05rem;
+}
+
+.heroj-video{ position:absolute; inset:0; z-index:0; pointer-events:none; }
+.heroj-video-el{
+  width:100%; height:100%;
+  object-fit:cover; object-position:center;
+  filter:brightness(.62);
+}
+
+/* dekorativni glow preko videa (ne hvata klikove) */
+.heroj-pozadina::before{
+  content:""; position:absolute; inset:-30%;
+  background:
+    radial-gradient(600px 300px at 50% 10%, rgba(59,130,246,.35), transparent 60%),
+    radial-gradient(800px 400px at 20% 80%, rgba(99,102,241,.25), transparent 60%);
+  filter:blur(40px);
+  pointer-events:none;
+  z-index:1;
+}
+
+/* Section */
+.sekcija{max-width:1100px;margin:36px auto;padding:0 16px}
+/* aktivni slajd fade-in */
+.slajd.trenutno{ animation: fadeIn 2s ease both }
+@keyframes fadeIn{
+  from{ opacity:0; transform: translateY(8px) }
+  to{ opacity:1; transform: none }
+}
+
+/* Search bar */
+.traka-pretrage{display:flex;
+  gap:10px;align-items:center;
+  background:var(--card);
+  border:1px solid rgba(148,163,184,.16);
+  border-radius:16px;padding:12px;
+  box-shadow:var(--shadow)}
+.traka-pretrage input[type="search"], .traka-pretrage select{
+  flex:1;
+  min-width:160px;
+  background:transparent;
+  border:1px solid rgba(148,163,184,.25);
+  border-radius:12px;padding:.55rem .7rem;
+  color:var(--text)}
+.traka-pretrage .cekirano{
+  display:flex;
+  align-items:center;
+  gap:.5rem}
+
+/* Slider */
+.sekcija .klizac{
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.slajdovi{
+  display: flex;
+  transition: transform .6s ease;
+  will-change: transform;
+  border-radius: 18px;
+}
+
+.slajd{
+  flex: 0 0 100%;
+  position: relative;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .35s ease;
+}
+.slajd.trenutno{
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.slajd img{
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 18px;
+}
+
+.slajd figcaption{
+  position: absolute;
+  left: 12px; bottom: 12px;
+  background: rgba(0,0,0,.5);
+  color: #fff;
+  padding: .35rem .5rem;
+  border-radius: .5rem;
+}
+
+/* strelice preko slike */
+.kontrola{
+  position: absolute;
+  top: 50%; transform: translateY(-50%);
+  border: 0; width: 36px; height: 36px;
+  border-radius: 50%;
+  background: rgba(0,0,0,.45);
+  color: #fff;
+  z-index: 2;
+  cursor: pointer;
+}
+.prethodno{ left: 14px; }
+.sledece{ right: 14px; }
+
+/* tačkice */
+.tacke{
+  display: flex; gap: 6px; justify-content: center; margin-top: 10px;
+}
+.tacke button{
+  width: 10px; height: 10px; border-radius: 50%; border: 0;
+  background: rgba(148,163,184,.35); cursor: pointer;
+}
+.tacke button[aria-current="true"]{ background: var(--primary); }
+
+@media (max-width: 860px){
+  .slajd img{ aspect-ratio: 4/3; }
+}
+
+/* Statistika – brojači (ulepšano) */
+.statistika{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap:20px;
+  align-items:stretch;
+  margin-top:10px;
+}
+.stavka-statistike{
+  position:relative;
+  background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0)), var(--card);
+  border:1px solid rgba(148,163,184,.16);
+  border-radius:18px;
+  box-shadow:var(--shadow);
+  padding:22px 18px;
+  text-align:center;
+  overflow:hidden;
+  transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:6px;
+  min-height:120px;
+}
+.stavka-statistike::before{
+  content:"";
+  position:absolute; inset:-1px;
+  border-radius:inherit;
+  background:
+    radial-gradient(240px 120px at -10% -10%, rgba(59,130,246,.18), transparent 60%),
+    radial-gradient(280px 140px at 110% 120%, rgba(99,102,241,.14), transparent 60%);
+  pointer-events:none;
+}
+.stavka-statistike::after{
+  content:"";
+  position:absolute; right:-28px; bottom:-28px;
+  width:160px; height:160px; border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, rgba(59,130,246,.25), transparent 60%);
+  pointer-events:none;
+}
+.stavka-statistike:hover{
+  transform:translateY(-4px);
+  border-color:rgba(148,163,184,.35);
+  box-shadow:0 14px 36px rgba(0,0,0,.35);
+}
+
+.broj-stat{
+  font-size:clamp(34px, 6vw, 56px);
+  font-weight:800;
+  letter-spacing:-0.02em;
+  line-height:1;
+  background:linear-gradient(180deg, #ffffff, #c6d6ff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  color:var(--text);
+}
+[data-theme="light"] .broj-stat{
+  background:linear-gradient(180deg, #0f172a, #334155);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.natpis-stat{
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  font-weight:700;
+  font-size:.9rem;
+}
+
+/* FAQ */
+.pitanja details{
+  background: var(--card);
+  border: 1px solid rgba(148,163,184,.16);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: .8rem 1rem;
+  margin: 10px 0;
+}
+.pitanja summary{
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  font-weight: 600;
+}
+.pitanja summary::-webkit-details-marker{ display:none; }
+.pitanja summary::after{
+  content: "+";
+  margin-left: auto;
+  width: 24px; height: 24px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(148,163,184,.3);
+}
+.pitanja details[open] summary::after{ content: "–"; }
+.pitanja .odgovor{
+  margin-top: .5rem;
+  color: var(--muted);
+}
+
+/* Footer */
+.podnozje-sajta{padding:28px 16px;text-align:center;color:var(--muted)}
+
+/* Responsive */
+@media (max-width: 860px){
+  .meni-preklopnik{display:inline-flex}
+  .glavni-meni{display:none}
+  .glavni-meni.open{display:block;position:absolute;top:56px;left:0;right:0;background:var(--card);border-top:1px solid rgba(148,163,184,.2);padding:10px 16px}
+  .glavni-meni > ul{flex-direction:column;align-items:flex-start}
+
+  /* dropdown na mob: po difoltu sakriven; otvori kad roditelj dobije .open (JS) */
+  .glavni-meni .ima-podmeni > .podmeni{
+    position:static;display:none;border:0;box-shadow:none;padding:0;margin-left:12px
+  }
+  .glavni-meni .ima-podmeni.open > .podmeni{display:block}
+
+  .traka-pretrage{flex-wrap:wrap}
+  .slajd img{height:260px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important}
+}

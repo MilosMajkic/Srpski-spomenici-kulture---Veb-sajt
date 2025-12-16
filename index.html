@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="sr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <title>Spomenici Srbije – Početna</title>
+  <meta name="description" content="Kulturalni spomenici Srbije – interaktivna mapa, galerija, fun factovi i mini kviz.">
+  <meta name="keywords" content="spomenici Srbije, kulturno nasleđe, interaktivna mapa, galerija, UNESCO, manastiri, tvrđave, arheološka nalazišta, istorija Srbije, turistički vodič, znamenitosti, Beograd, Vojvodina, Kosovo i Metohija">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Spomenici Srbije">
+  <meta property="og:description" content="Istraži spomenike Srbije uz mapu, galeriju i mini kviz.">
+  <meta property="og:image" content="images/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="preload" href="css/index.css" as="style">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="canonical" href="https://example.com/">
+  <meta name="robots" content="index,follow">
+
+</head>
+<body data-theme="light">
+  <a class="preskoci-link" href="#main">Preskoči na sadržaj</a>
+
+  <header class="zaglavlje-sajta">
+    <div class="brend">
+
+      <a href="index.html" class="logo" aria-label="Spomenici Srbije - početna">
+        <img src="slike/logo.png" alt="logo">
+        <span>Spomenici Srbije</span>
+      </a>
+    </div>
+
+    <button class="meni-preklopnik" aria-expanded="false" aria-controls="nav" aria-label="Otvori meni">
+      ☰
+    </button>
+
+    <nav id="nav" class="glavni-meni" aria-label="Glavna navigacija">
+      <ul>
+        <li><a class="aktivno" href="index.html">Početna</a></li>
+        <li class="ima-podmeni">
+          <button aria-haspopup="true" aria-expanded="false">Spomenici</button>
+          <ul class="podmeni" aria-label="Podmeni spomenici">
+            <li><a href="stranice/mapa.html">Mapa</a></li>
+            <li><a href="stranice/galerija.html">Galerija</a></li>
+            <li><a href="stranice/istorija.html">Istorija</a></li>
+          </ul>
+        </li>
+        <li><a href="stranice/o-nama.html">O nama</a></li>
+        <li><a href="stranice/kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <div class="akcije-zaglavlja">
+      <button id="tema" class="dugme prozirno" aria-pressed="false">🌙 Tamna</button>
+      <div class="velicina-fonta">
+        <button class="dugme prozirno" id="fontMinus" aria-label="Smanji font">A−</button>
+        <button class="dugme prozirno" id="fontPlus" aria-label="Povećaj font">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+   
+    <section class="heroj">
+    
+      <div class="heroj-video" aria-hidden="true">
+        <video class="heroj-video-el"
+               autoplay muted loop playsinline
+               poster="media/hero-poster.jpg">
+          <source src="slike/srbija.mp4" type="video/mp4">
+          Vaš pregledač ne podržava video tag.
+        </video>
+      </div>
+
+      
+      <div class="heroj-sadrzaj">
+        <h1><span class="svetlucanje">Kulturalni spomenici Srbije</span></h1>
+        <p>Otkrij znamenitosti Srbije uz interaktivnu mapu, kratke priče i zanimljivosti.</p>
+        <div class="heroj-cta">
+          <a class="dugme primarno" href="mapa.html">Istraži mapu</a>
+          <a class="dugme" href="galerija.html">Pogledaj galeriju</a>
+        </div>
+      </div>
+
+    
+      <div class="heroj-pozadina" aria-hidden="true"></div>
+
+     
+      <noscript><img src="media/hero-poster.jpg" alt="" style="width:100%;display:block;"></noscript>
+    </section>
+
+    <section class="sekcija">
+      <h2>Brza pretraga</h2>
+      <form id="homeSearch" class="traka-pretrage" role="search" aria-label="Pretraga spomenika">
+        <input type="search" id="q" placeholder="Pretraga po nazivu, gradu…" aria-label="Unesite pojam">
+        <select id="fRegion" aria-label="Filter region">
+          <option value="">Region</option>
+          <option value="Raški okrug">Raški okrug</option>
+          <option value="Pećki okrug">Pećki okrug</option>
+          <option value="Kosovo i Metohija">Kosovo i Metohija</option>
+          <option value="Kosovo Polje">Kosovo Polje</option>
+          <option value="Vojvodina">Vojvodina</option>
+          <option value="Beograd">Beograd</option>
+          <option value="Niš">Niš</option>
+        </select>
+        <select id="fEra" aria-label="Filter era">
+          <option value="">Era</option>
+          <option>Srednji vek</option><option>Antika</option><option>Moderno</option>
+        </select>
+        <label class="cekirano"><input type="checkbox" id="fUnesco"> UNESCO</label>
+        <button class="dugme" type="submit">Pretraži</button>
+      </form>
+    </section>
+
+  
+    <section class="sekcija">
+      <h2>Izdvojeni spomenici</h2>
+      <div class="klizac" data-slider>
+        <div class="slajdovi">
+          <figure class="slajd trenutno">
+            <img src="slike/studenica.jpg" alt="Manastir Studenica">
+            <figcaption>Studenica (UNESCO)</figcaption>
+          </figure>
+          <figure class="slajd">
+            <img src="slike/decani.jpg" alt="Manastir Visoki Dečani">
+            <figcaption>Visoki Dečani (UNESCO, KiM)</figcaption>
+          </figure>
+          <figure class="slajd">
+            <img src="slike/gazimgrad.jpg" alt="Felix Romuliana Gamzigrad">
+            <figcaption>Felix Romuliana – Gamzigrad (UNESCO)</figcaption>
+          </figure>
+        </div>
+        <button class="kontrola prethodno" aria-label="Prethodna">‹</button>
+        <button class="kontrola sledece" aria-label="Sledeća">›</button>
+        <div class="tacke" aria-label="Indikatori slajdera"></div>
+      </div>
+    </section>
+
+   
+    <section class="sekcija">
+      <h2>Statistika projekta</h2>
+
+      <div class="statistika" id="stats">
+        <article class="stavka-statistike">
+          <div class="broj-stat" id="stat-spomenici" aria-label="Broj spomenika">0</div>
+          <div class="natpis-stat">Spomenika</div>
+        </article>
+
+        <article class="stavka-statistike">
+          <div class="broj-stat" id="stat-unesco" aria-label="Broj UNESCO lokacija">0</div>
+          <div class="natpis-stat">UNESCO lokacija</div>
+        </article>
+
+        <article class="stavka-statistike">
+          <div class="broj-stat" id="stat-gradovi" aria-label="Broj gradova ili regiona">0</div>
+          <div class="natpis-stat">Gradova/regiona</div>
+        </article>
+
+        <article class="stavka-statistike">
+          <div class="broj-stat" id="stat-fotke" aria-label="Broj fotografija">0</div>
+          <div class="natpis-stat">Fotografija</div>
+        </article>
+      </div>
+    </section>
+
+    
+    <section class="sekcija">
+      <h2>Česta pitanja</h2>
+      <div class="pitanja" id="faq">
+        <details>
+          <summary>Kako birate koje spomenike prikazujete?</summary>
+          <div class="odgovor">
+            Fokus je na kulturalnim spomenicima Srbije. Prioritet imaju nacionalna dobra i lokacije sa verifikovanim izvorima.
+          </div>
+        </details>
+
+        <details>
+          <summary>Odakle su podaci i fotografije?</summary>
+          <div class="odgovor">
+            Opisi su sažeci iz javno dostupnih izvora i literature; fotografije su iz našeg arhiva ili uz dozvolu autora (navedeno u galeriji).
+          </div>
+        </details>
+
+        <details>
+          <summary>Kako da prijavim grešku ili pošaljem dopunu?</summary>
+          <div class="odgovor">
+            Pišite preko <a href="kontakt.html">kontakt stranice</a> ili emaila – rado ispravljamo i dopunjavamo sadržaj.
+          </div>
+        </details>
+
+        <details>
+          <summary>Da li postoji offline vodič ili dataset?</summary>
+          <div class="odgovor">
+            U pripremi je CSV/GeoJSON dataset. Do tada koristite <a href="mapa.html">interaktivnu mapu</a> i galeriju.
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="podnozje-sajta">
+    <p>© <span id="y"></span> Spomenici Srbije • <a href="o-nama.html">O projektu</a> • <a href="mapa.html">Mapa</a> • <a href="kontakt.html">Kontakt</a></p>
+  </footer>
+
+  <script src="skripte/script.js" defer></script>
+  <script src="skripte/search.js" defer></script>
+  <script src="skripte/slider.js" defer></script>
+</body>
+</html>

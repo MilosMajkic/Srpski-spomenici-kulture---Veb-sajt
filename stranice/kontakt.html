@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <title>Kontakt</title>
+  <meta name="description" content="Kontakt forma projekta Spomenici Srbije.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="../slike/favicon.ico">
+  <link rel="stylesheet" href="../css/stil.css">
+</head>
+<body>
+<header class="zaglavlje jednostavno">
+  <a class="znak" href="../index.html">
+    <img src="../slike/logo.png" alt="logo">
+    <span>Spomenici – Kontakt</span>
+  </a>
+    <nav id="nav" class="glavni-meni" aria-label="Glavna navigacija">
+      <ul>
+        <li><a class="aktivno" href="../index.html">Početna</a></li>
+        <li class="ima-podmeni">
+          
+          <ul class="podmeni" aria-label="Podmeni spomenici">
+            <li><a href="mapa.html">Mapa</a></li>
+            <li><a href="galerija.html">Galerija</a></li>
+            <li><a href="istorija.html">Istorija</a></li>
+          </ul>
+        </li>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+</header>
+
+<main class="sekcija">
+  <h1>Pišite nam</h1>
+  <form id="formaKontakt" novalidate class="forma kartica">
+    <label>Ime i prezime
+      <input type="text" name="ime" required minlength="2" placeholder="npr. Ana Anić">
+    </label>
+    <label>Email
+      <input type="email" name="email" required placeholder="npr. ana@example.com">
+    </label>
+    <label>Poruka
+      <textarea name="poruka" required minlength="10" rows="5" placeholder="Vaša poruka…"></textarea>
+    </label>
+    <label class="oznaka">
+      <input type="checkbox" name="privatnost" required>
+      Prihvatam politiku privatnosti
+    </label>
+    <button class="dugme primarno" type="submit">Pošalji</button>
+    <p id="porukaForme" role="alert" class="mutirano"></p>
+  </form>
+</main>
+
+<footer class="futer">
+  <p>© <span id="y"></span> Spomenici Srbije</p>
+</footer>
+
+<script src="../skripte/script.js" defer></script>
+<script src="../skripte/kontakt.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <title>Istorijska vremenska linija – Spomenici Srbije</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+<link href="../css/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .timeline { border-left: 3px solid rgba(0,0,0,.08); position: relative; padding-left: 1.25rem; }
+    .timeline .t-marker { position:absolute; left:-10px; width:14px; height:14px; border-radius:50%; background:#0d6efd; box-shadow:0 0 0 4px rgba(13,110,253,.15); }
+    .era-title { scroll-margin-top: 90px; }
+    .card-img-top { object-fit: cover; height: 180px; }
+    .badge + .badge { margin-left: .25rem; }
+  </style>
+</head>
+<body>
+
+<!-- Navigacija -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html">Spomenici Srbije</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Početna</a></li>
+        <li class="nav-item"><a class="nav-link" href="mapa.html">Mapa</a></li>
+        <li class="nav-item"><a class="nav-link" href="galerija.html">Galerija</a></li>
+        <li class="nav-item"><a class="nav-link" href="o-nama.html">O nama</a></li>
+        <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+        <li class="nav-item"><a class="nav-link active" href="istorija.html">Istorija</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="py-5 bg-light border-bottom">
+  <div class="container text-center">
+    <h1 class="display-6 mb-2">Istorijska vremenska linija</h1>
+    <p class="text-muted mb-0">Spomenici grupisani po epohama: Antika, Srednji vek, Novi vek.</p>
+  </div>
+</header>
+
+<!-- Filter epoha -->
+<div class="bg-white border-bottom">
+  <div class="container">
+    <ul class="nav nav-pills py-3 justify-content-center gap-2" id="eraFilters">
+      <li class="nav-item"><a class="nav-link active" data-era="Sve" href="#">Sve epohe</a></li>
+      <li class="nav-item"><a class="nav-link" data-era="Antika" href="#">Antika</a></li>
+      <li class="nav-item"><a class="nav-link" data-era="Srednji vek" href="#">Srednji vek</a></li>
+      <li class="nav-item"><a class="nav-link" data-era="Novi vek" href="#">Novi vek</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Timeline sadržaj -->
+<main class="container py-5">
+  <section id="timeline" class="timeline"></section>
+</main>
+
+<!-- Footer -->
+<footer class="py-4 bg-white text-white-50">
+  <div class="container text-center">
+    <small>&copy; <span id="y"></span> Spomenici Srbije • Istorijska vremenska linija</small>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="../skripte/js/bootstrap.bundle.min.js"></script>
+<!--JS -->
+<script src="../skripte/istorija.js"></script>
+  <script src="../skripte/script.js" defer></script>
+</body>
+</html>
